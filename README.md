@@ -1,5 +1,8 @@
 # Air_Q
 # ESP32 Air Quality & Temprature Sensor
+<img src="Prototype_image/IMG_0866.jpg" width="700" />
+
+## 🚀 Prototype
 <img src="Prototype_image/WebPage_Test.png" width="500" />
 
 An ESP32-powered environmental monitoring node and weather station built on a custom-designed PCB. This project integrates  digital sensor suites to log real-time air quality metrics, temperature, and humidity, emphasizing robust hardware design principles and clean embedded firmware.
@@ -52,7 +55,6 @@ Notes:1-The current prototype connects the SCD-40 module via pin headers for eas
 
 2-Pins are flipped on module
 <img src="Prototype_image/PCB_xray.png" width="800" />
-## Final Result
-<img src="Prototype_image/IMG_0866.jpg" width="800" />
+
 
 
