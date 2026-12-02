@@ -51,9 +51,10 @@ The firmware is designed with modularity in mind, separating sensor driver logic
    
    <img src="Prototype_image/PCB_3D.png" width="800" />
 
-Notes:1-The current prototype connects the SCD-40 module via pin headers for easy testing. Future PCB revisions will feature a surface-mounted SCD-40 soldered directly onto the board. 
-
+Notes:
+1-The current prototype connects the SCD-40 module via pin headers for easy testing. Future PCB revisions will feature a surface-mounted SCD-40 soldered directly onto the board. 
 2-Pins are flipped on module
+
 <img src="Prototype_image/PCB_xray.png" width="800" />
 
 
